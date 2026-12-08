@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function waktu (){
+    let jam = Number (prompt ("masukan jam")) //input//
+    let menit = Number (prompt ("masukan menit")) //input//
+    let detik = Number (prompt ("masukan detik")) //input//
+    let totaldetik = (jam * 3600) + (menit * 60) + detik
+
+     alert ("total detik adalah:" + totaldetik)
+    }
+    waktu();
+    
+    try {
+    alert("total detik adalah " + waktu());
+    } catch(err) {
+    alert("Ada yang salah! \n" + err.name + " " + err.message);
+    }
+    </script>
+</body>
+</html>

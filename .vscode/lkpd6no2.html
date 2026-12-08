@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function bioskop() {
+    let vip = Number(prompt("Jumlah tiket VIP terjual:"));
+    let eksekutif = Number(prompt("Jumlah tiket Eksekutif terjual:"));
+    let ekonomi = Number(prompt("Jumlah tiket Ekonomi terjual:"));
+
+
+    let hargaVIP = 100000;
+    let hargaEksekutif = 75000;
+    let hargaEkonomi = 50000;
+
+    let penjualanVIP = vip * hargaVIP;
+    let penjualanEksekutif = eksekutif * hargaEksekutif;
+    let penjualanEkonomi = ekonomi * hargaEkonomi;
+
+    let persenVIP;
+
+    if (vip >= 35) {
+        persenVIP = 0.25;
+    } else if (vip >= 20) {
+        persenVIP = 0.15;
+    } else {
+        persenVIP = 0.05;
+    }
+
+    let persenEksekutif;
+
+    if (eksekutif >= 40) {
+        persenEksekutif = 0.20;
+    } else if (eksekutif >= 20) {
+        persenEksekutif = 0.10;
+    } else {
+        persenEksekutif = 0.02;
+    }
+
+    
+    let persenEkonomi = 0.07;
+
+    let untungVIP = penjualanVIP * persenVIP;
+    let untungEksekutif = penjualanEksekutif * persenEksekutif;
+    let untungEkonomi = penjualanEkonomi * persenEkonomi;
+    let totalTiket = vip + eksekutif + ekonomi;
+    let totalKeuntungan = untungVIP + untungEksekutif + untungEkonomi;
+
+    alert(
+        "HASIL PENJUALAN BIOSKOP\n\n" +
+        "Tiket VIP: " + vip + " tiket\n" +
+        "Keuntungan VIP: Rp" + untungVIP + "\n\n" +
+        "Tiket Eksekutif: " + eksekutif + " tiket\n" +
+        "Keuntungan Eksekutif: Rp" + untungEksekutif + "\n\n" +
+        "Tiket Ekonomi: " + ekonomi + " tiket\n" +
+        "Keuntungan Ekonomi: Rp" + untungEkonomi + "\n\n" +
+        "Total Tiket: " + totalTiket + "\n" +
+        "Total Keuntungan: Rp" + totalKeuntungan
+    );
+} bioskop();
+    try {
+        alert("keuntungannya adalah " + bioskop());
+        } catch(err) {
+            alert("Ada yang salah! \n" + err.name + " " + err.message);
+        }
+    </script>
+</body>
+</html>

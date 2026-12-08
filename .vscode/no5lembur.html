@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    function GajiLembur(){
+    let jamLembur = Number(prompt("masukan jam lembur"))
+
+    if (jamLembur < 6) {
+        alert(" dapat gaji lembur Rp100.000");
+    } else if (jamLembur == 6){
+        alert(" dapat gaji lembur Rp200.000");
+    } else {
+        alert ("dapat gaji lembur Rp300.000");
+    }
+} GajiLembur();
+    try {
+        alert("gaji yang didapat adalah " +  GajiLembur ());
+        } catch(err) {
+            alert("Ada yang salah! \n" + err.name + " " + err.message);
+        }
+   </script> 
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+    function gaji(){
+    let nama = prompt ("masukan nama") //input//
+    let gajipokok = Number (prompt("masukan gaji pokok")) //input//
+    let tunjangan = gajipokok * 0.2 //proses//
+    let pajak = gajipokok * 0.15 //proses//
+    let gajibersih = (gajipokok - pajak) + tunjangan //proses//
+
+    alert ("=======gaji karyawan=====" +"\n"+
+    "nama karyawan : "+ nama + "\n" +
+    "gaji pokok karyawan : " + gajipokok + "\n" +
+    "tunjangan karyawan : " + tunjangan + "\n" +
+    "pajak karyawan : " + pajak + "\n" +
+     "gaji bersih karyawan : " + gajibersih + "\n"
+     )
+    }
+    gaji();
+    
+    try {
+    alert("gaji bersih karyawan adalah  " + gaji());
+    } catch(err) {
+    alert("Ada yang salah! \n" + err.name + " " + err.message);
+    }
+     </script>
+</body>
+</html>

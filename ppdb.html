@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //soal ppdb
+        let jalurrapot1 = 0;
+        let jalurprestasi = 0;
+        let numerasi = 50;
+        let tesjurusan = 75;
+        let tahunkedua = true;
+        //if neneknya
+
+        if (jalurrapot1 >= 85) { //parameter//
+            console.log ("selamat  masuk jalur rapot");
+             if (numerasi >75) {
+                console.log ("lolos numerasi lanjut tes jurusan");
+                if (tesjurusan >= 75) {
+                    console.log ("selamat anda diterima");
+                } else {
+                    console.log ("maaf anda tidak diterima");
+                }
+             } else {
+                console.log ("maaf tidak lolos")
+             }
+        } else if (jalurprestasi >75 && jalurprestasi <= 85) {
+            console.log ("selamat masuk jalur prestasi");
+            //ibu dan anak// //ibu numerasi// //anak tesjurusan//
+            if (numerasi >75) {
+                console.log ("selamat anda diterima");
+            } else {
+                console.log ("maaf anda tidak diterima");
+            }
+        } else {
+            console.log ("maaf anda tidak diterima");
+            if (tahunkedua == true){
+                console.log ("silahkan coba tahun kedua")
+            } else {
+                console.log ("tidak bisa coba tahun kedua")
+            }
+        }
+    </script>
+</body>
+</html>

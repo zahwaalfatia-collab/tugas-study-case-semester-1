@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function angka (){
+    let terbesar = -Infinity;
+    let terkecil = Infinity
+    let total = 0;
+
+    for (let f = 1; f <= 20; f++){
+        let angka = Number(prompt("masukan bilangan ke-${f}"))
+
+        total += angka;
+
+        if ( angka > terbesar){
+            terbesar = angka;
+        }
+
+        if (angka > terbesar){
+            terkecil = angka;
+        }
+    }
+
+    let rata = total /20;
+
+    alert(
+        "bilangan terbesar : " +
+        terbesar +
+        "\n"+
+        "bilangan terkecil : " +
+        terkecil +
+        "\n" +
+        "rata-rata : " +
+        rata,
+    );
+} angka();
+    try {
+        alert("rata-rata bilangan" + angka());
+        } catch(err) {
+            alert("Ada yang salah! \n" + err.name + " " + err.message);
+        }
+    </script>
+</body>
+</html>

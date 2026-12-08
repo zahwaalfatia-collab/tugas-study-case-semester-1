@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <script>
+    function peminjaman (){
+    let jam = Number (prompt("masukan jam peminjaman"))
+    let menit = Number (prompt("masukan menit peminjaman"))
+    let nama = prompt ("masukan nama lengkap")
+    let nis = Number (prompt("masukan nis"))
+    let rombel = prompt ("masukan nama rombel")
+    let jenislaptop = prompt ("masukan jenis laptop")
+    let jaminan = prompt ("masukan jaminan")
+
+    let alasan ="";
+    let status ="";
+
+    if (jam >=8 && jam <=15) {
+        if (nama != "" && nis !== 0 && rombel != ""&& jenislaptop != "") {
+            if (jaminan == "BKP" || jaminan == "kartu pelajar") {
+                status = "DISETUJUI"
+                alasan = "karena semuanya telah memenuhi syarat"
+            } else {
+                status = "tidak disetujui"
+                alasan = "karena tidak memberi jaminan"
+            }
+
+        }else{
+            status = "tidak diterima"
+            alasan = "karena data diri tidak terisi"
+        }
+
+    }else {
+        status = "tidak disetujui"
+        alasan = "karena waktunya tidak sesui"
+    }
+    alert('====== peminjaman laptop ======' + "\n" +
+    "alasan: " + alasan + "\n" +
+    "status : " + status + "\n" +
+    "nama : " + nama + "\n" +
+    "nis : " + nis + "\n" +
+    "rombel : " + rombel +"\n" +
+    "jenis laptop : " + jenislaptop + "\n" +
+    "janiman : " + jaminan + "\n" 
+    ) 
+}
+    peminjaman;
+    try {
+        alert("status" + peminjaman());
+        } catch(err) {
+            alert("Ada yang salah! \n" + err.name + " " + err.message);
+        }
+  </script>  
+</body>
+</html>

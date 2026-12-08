@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let berat = Number(prompt("masukan berat buah (kg) "))
+    function hargabuah (berat) {
+    let hargapergram = 500
+    let totalharga = berat * hargapergram * 10;
+    let diskon = hargapergrampergram * berat * 10 * 0.05;
+    return totalharga - diskon;
+    
+    alert("total harga buah: Rp " + hargabuah (berat));
+    }
+    buah();
+
+    try {
+    alert("total harga buah jeruk adalah Rp. " + hargabuah(berat));
+    } catch(err) {
+        alert("Ada yang salah! \n" + err.name + " " + err.message);
+    }
+    </script>
+</body>
+</html>

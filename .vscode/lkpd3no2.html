@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let bilangan = Number (prompt("masukan bilangan bulat:"))
+        function hitung (a){
+            let satuan = a % 10
+            let puluhan = Math.floor(a / 10) % 10
+            let ratusan = Math.floor(a / 100) % 10
+
+        alert (
+            "satuan : " + satuan + "\n" +
+            "puluhan : " + puluhan + "\n" +
+            "ratusan : " + ratusan + "\n"
+        )
+        }
+        hitung(bilangan);
+
+        try {
+        alert("bilangan bulat " + hitung(a));
+        } catch(err) {
+            alert("Ada yang salah! \n" + err.name + " " + err.message);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function dataPegawai() {
+    let kode = prompt("Masukkan kode pegawai:")
+    let golongan = kode.substring(0, 1)
+    let tanggal = kode.substring(1, 3)
+    let bulan = kode.substring(3, 5)
+    let tahun = kode.substring(5, 9)
+    let nomor = kode.substring(9, 11)
+
+    let namaBulan = [
+        "JANUARI", "FEBRUARI", "MARET",
+        "APRIL", "MEI", "JUNI",
+        "JULI", "AGUSTUS", "SEPTEMBER",
+        "OKTOBER", "NOVEMBER", "DESEMBER"
+    ]
+
+    alert("Golongan: " + golongan +
+          "\nTanggal lahir: " + tanggal +
+          "\nBulan lahir: " + namaBulan[Number(bulan) - 1] +
+          "\nTahun lahir: " + tahun +
+          "\nNomor urut: " + nomor
+        )
+
+} dataPegawai();
+
+try {
+    alert("golongan pegawai " + dataPegawai());
+    } catch(err) {
+        alert("Ada yang salah! \n" + err.name + " " + err.message);
+    }
+    </script>
+</body>
+</html>
